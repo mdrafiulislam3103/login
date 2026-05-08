@@ -1,0 +1,6 @@
+{
+  "name": "Secure Auth Hub",
+  "description": "A high-performance React and Firebase authentication system featuring secure login, registration, and user profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
